@@ -1,0 +1,25 @@
+# Configuração local e conversas (nunca vão para o GitHub)
+.env
+.env.local
+*.db
+.adk/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+.pytest_cache/
+
+# Node
+node_modules/
+dist/
+
+# Logs
+*.log
+
+# Sistema / editores
+.DS_Store
+.vscode/
+.idea/
+*.swp
